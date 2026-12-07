@@ -1,0 +1,1 @@
+GitHub Pages: ZIPを展開し、index.html、manifest.webmanifest、PNG 2枚をリポジトリの公開フォルダに配置。Settings > Pages で公開ブランチを選択。公開URLをスマホで開いてテストしてください。iPhoneはSafariの共有からホーム画面に追加。AndroidはChromeのメニューからホーム画面に追加。オフライン対応は未実装。AIモデルは初回に外部から読み込みます。公式データ全件照合・実機テスト未完了のため試作版として扱ってください。
